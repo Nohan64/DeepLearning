@@ -1,0 +1,6 @@
+pair_id,status,elements,clearance_ref,readback_ref
+p001,CORRECT,,csa four alpha bravo climb flight level three four zero,climbing three four zero csa four alpha bravo
+p002,ERREUR,NIVEAU,lufthansa two echo lima descend flight level one two zero,descend flight level two one zero lufthansa two echo lima
+p003,INCOMPLET,NIVEAU,speedbird four four romeo climb flight level two eight zero,wilco speedbird four four romeo
+p004,CORRECT,,easy six kilo hotel radar contact,wilco easy six kilo hotel
+p005,ERREUR,INDICATIF,csa four alpha bravo turn left heading two one zero,turn left heading two one zero csa four bravo alpha

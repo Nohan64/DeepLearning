@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "test_sha256": "f82b07671d19b334416a3b76e1157c9f33e10ad696ef0507f704f18dced5511c",
+    "injected_pairs": 216,
+    "injected_in_wrong_split": [],
+    "injected_unknown_parent": [],
+    "injected_from_test": [],
+    "near_duplicates_ours": [],
+    "near_duplicates_inherited_from_parent": 4
+  },
+  "info": {
+    "near_duplicate_threshold": 0.98,
+    "base_test_vs_train_val_near_duplicates": 10,
+    "note": "quasi-doublons du jeu de base : phraséologie répétitive, découpage de l'enseignant, non bloquant",
+    "pairs_per_split": {
+      "train": 1617,
+      "val": 287,
+      "test": 397
+    }
+  },
+  "status": "OK",
+  "failures": []
+}

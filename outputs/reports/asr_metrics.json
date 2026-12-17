@@ -1,0 +1,81 @@
+{
+  "train": {
+    "wer_corpus": 0.7573755681657773,
+    "wer_median_per_turn": 0.46153846153846156,
+    "turns": 2864,
+    "element_error_rate": 0.297795771479982,
+    "element_error_rate_by_element": {
+      "PISTE": 0.2798913043478261,
+      "FRÉQUENCE": 0.33418367346938777,
+      "VITESSE": 0.25806451612903225,
+      "CAP": 0.22123893805309736,
+      "NIVEAU": 0.16970387243735763,
+      "ROUTE": 0.714765100671141,
+      "TRANSPONDEUR": 0.03571428571428571,
+      "QNH": 0.3018867924528302
+    },
+    "element_values": {
+      "PISTE": 368,
+      "FRÉQUENCE": 392,
+      "VITESSE": 93,
+      "CAP": 113,
+      "NIVEAU": 878,
+      "ROUTE": 298,
+      "TRANSPONDEUR": 28,
+      "QNH": 53
+    },
+    "correct_pairs_with_value_lost_by_whisper": 306
+  },
+  "val": {
+    "wer_corpus": 1.1187727344614897,
+    "wer_median_per_turn": 0.5,
+    "turns": 512,
+    "element_error_rate": 0.34491315136476425,
+    "element_error_rate_by_element": {
+      "NIVEAU": 0.24375,
+      "FRÉQUENCE": 0.3181818181818182,
+      "CAP": 0.2894736842105263,
+      "PISTE": 0.3611111111111111,
+      "VITESSE": 0.2222222222222222,
+      "TRANSPONDEUR": 0.3333333333333333,
+      "ROUTE": 0.825,
+      "QNH": 0.4
+    },
+    "element_values": {
+      "NIVEAU": 160,
+      "FRÉQUENCE": 66,
+      "CAP": 38,
+      "PISTE": 72,
+      "VITESSE": 9,
+      "TRANSPONDEUR": 3,
+      "ROUTE": 40,
+      "QNH": 15
+    },
+    "correct_pairs_with_value_lost_by_whisper": 67
+  },
+  "test": {
+    "wer_corpus": 0.7666124771387929,
+    "wer_median_per_turn": 0.45454545454545453,
+    "turns": 794,
+    "element_error_rate": 0.32371794871794873,
+    "element_error_rate_by_element": {
+      "FRÉQUENCE": 0.34615384615384615,
+      "NIVEAU": 0.2076271186440678,
+      "VITESSE": 0.47619047619047616,
+      "PISTE": 0.2542372881355932,
+      "ROUTE": 0.8055555555555556,
+      "CAP": 0.1794871794871795,
+      "TRANSPONDEUR": 0.375
+    },
+    "element_values": {
+      "FRÉQUENCE": 130,
+      "NIVEAU": 236,
+      "VITESSE": 21,
+      "PISTE": 118,
+      "ROUTE": 72,
+      "CAP": 39,
+      "TRANSPONDEUR": 8
+    },
+    "correct_pairs_with_value_lost_by_whisper": 90
+  }
+}

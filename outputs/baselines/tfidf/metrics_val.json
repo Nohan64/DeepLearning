@@ -1,0 +1,502 @@
+{
+  "val_ref": {
+    "status": {
+      "n": 287,
+      "accuracy": 0.627177700348432,
+      "f1_macro": 0.4971769281701472,
+      "recall_ERREUR": 0.75,
+      "recall_INCOMPLET": 0.4074074074074074,
+      "false_alarms_per_100_correct": 36.40350877192983,
+      "confusion_matrix": [
+        [
+          145,
+          31,
+          52
+        ],
+        [
+          15,
+          11,
+          1
+        ],
+        [
+          8,
+          0,
+          24
+        ]
+      ],
+      "support": {
+        "CORRECT": 228,
+        "INCOMPLET": 27,
+        "ERREUR": 32
+      }
+    },
+    "elements": {
+      "f1_micro": 0.39111111111111113,
+      "per_element": {
+        "INDICATIF": {
+          "support": 0,
+          "recall": null,
+          "predicted": 0
+        },
+        "NIVEAU": {
+          "support": 39,
+          "recall": 0.7692307692307693,
+          "predicted": 93
+        },
+        "CAP": {
+          "support": 6,
+          "recall": 1.0,
+          "predicted": 18
+        },
+        "VITESSE": {
+          "support": 2,
+          "recall": 0.5,
+          "predicted": 3
+        },
+        "ROUTE": {
+          "support": 3,
+          "recall": 0.3333333333333333,
+          "predicted": 8
+        },
+        "PISTE": {
+          "support": 8,
+          "recall": 0.75,
+          "predicted": 29
+        },
+        "TRANSPONDEUR": {
+          "support": 0,
+          "recall": null,
+          "predicted": 1
+        },
+        "QNH": {
+          "support": 1,
+          "recall": 0.0,
+          "predicted": 2
+        },
+        "FRÉQUENCE": {
+          "support": 3,
+          "recall": 0.0,
+          "predicted": 9
+        }
+      }
+    },
+    "by_source": {
+      "corpus": {
+        "status": {
+          "n": 256,
+          "accuracy": 0.609375,
+          "f1_macro": 0.3547806216857296,
+          "recall_ERREUR": 0.0,
+          "recall_INCOMPLET": 0.4074074074074074,
+          "false_alarms_per_100_correct": 36.40350877192983,
+          "confusion_matrix": [
+            [
+              145,
+              31,
+              52
+            ],
+            [
+              15,
+              11,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "support": {
+            "CORRECT": 228,
+            "INCOMPLET": 27,
+            "ERREUR": 1
+          },
+          "correct_count": 156
+        },
+        "elements": {
+          "f1_micro": 0.21428571428571427,
+          "per_element": {
+            "INDICATIF": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "NIVEAU": {
+              "support": 8,
+              "recall": 0.5,
+              "predicted": 67
+            },
+            "CAP": {
+              "support": 6,
+              "recall": 1.0,
+              "predicted": 18
+            },
+            "VITESSE": {
+              "support": 2,
+              "recall": 0.5,
+              "predicted": 3
+            },
+            "ROUTE": {
+              "support": 3,
+              "recall": 0.3333333333333333,
+              "predicted": 8
+            },
+            "PISTE": {
+              "support": 8,
+              "recall": 0.75,
+              "predicted": 29
+            },
+            "TRANSPONDEUR": {
+              "support": 0,
+              "recall": null,
+              "predicted": 1
+            },
+            "QNH": {
+              "support": 1,
+              "recall": 0.0,
+              "predicted": 2
+            },
+            "FRÉQUENCE": {
+              "support": 3,
+              "recall": 0.0,
+              "predicted": 9
+            }
+          }
+        }
+      },
+      "student_injected": {
+        "status": {
+          "n": 31,
+          "accuracy": 0.7741935483870968,
+          "f1_macro": 0.2909090909090909,
+          "recall_ERREUR": 0.7741935483870968,
+          "recall_INCOMPLET": null,
+          "false_alarms_per_100_correct": null,
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              24
+            ]
+          ],
+          "support": {
+            "CORRECT": 0,
+            "INCOMPLET": 0,
+            "ERREUR": 31
+          },
+          "correct_count": 24
+        },
+        "elements": {
+          "f1_micro": 0.9122807017543859,
+          "per_element": {
+            "INDICATIF": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "NIVEAU": {
+              "support": 31,
+              "recall": 0.8387096774193549,
+              "predicted": 26
+            },
+            "CAP": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "VITESSE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "ROUTE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "PISTE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "TRANSPONDEUR": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "QNH": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "FRÉQUENCE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "val_whisper": {
+    "status": {
+      "n": 287,
+      "accuracy": 0.6515679442508711,
+      "f1_macro": 0.46313841007335205,
+      "recall_ERREUR": 0.625,
+      "recall_INCOMPLET": 0.2222222222222222,
+      "false_alarms_per_100_correct": 29.385964912280706,
+      "confusion_matrix": [
+        [
+          161,
+          29,
+          38
+        ],
+        [
+          17,
+          6,
+          4
+        ],
+        [
+          12,
+          0,
+          20
+        ]
+      ],
+      "support": {
+        "CORRECT": 228,
+        "INCOMPLET": 27,
+        "ERREUR": 32
+      }
+    },
+    "elements": {
+      "f1_micro": 0.36065573770491804,
+      "per_element": {
+        "INDICATIF": {
+          "support": 0,
+          "recall": null,
+          "predicted": 0
+        },
+        "NIVEAU": {
+          "support": 39,
+          "recall": 0.6923076923076923,
+          "predicted": 73
+        },
+        "CAP": {
+          "support": 6,
+          "recall": 0.5,
+          "predicted": 15
+        },
+        "VITESSE": {
+          "support": 2,
+          "recall": 0.0,
+          "predicted": 0
+        },
+        "ROUTE": {
+          "support": 3,
+          "recall": 0.3333333333333333,
+          "predicted": 6
+        },
+        "PISTE": {
+          "support": 8,
+          "recall": 0.25,
+          "predicted": 17
+        },
+        "TRANSPONDEUR": {
+          "support": 0,
+          "recall": null,
+          "predicted": 1
+        },
+        "QNH": {
+          "support": 1,
+          "recall": 0.0,
+          "predicted": 1
+        },
+        "FRÉQUENCE": {
+          "support": 3,
+          "recall": 0.0,
+          "predicted": 8
+        }
+      }
+    },
+    "by_source": {
+      "corpus": {
+        "status": {
+          "n": 256,
+          "accuracy": 0.65234375,
+          "f1_macro": 0.3282343927505218,
+          "recall_ERREUR": 0.0,
+          "recall_INCOMPLET": 0.2222222222222222,
+          "false_alarms_per_100_correct": 29.385964912280706,
+          "confusion_matrix": [
+            [
+              161,
+              29,
+              38
+            ],
+            [
+              17,
+              6,
+              4
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "support": {
+            "CORRECT": 228,
+            "INCOMPLET": 27,
+            "ERREUR": 1
+          },
+          "correct_count": 167
+        },
+        "elements": {
+          "f1_micro": 0.15503875968992248,
+          "per_element": {
+            "INDICATIF": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "NIVEAU": {
+              "support": 8,
+              "recall": 0.5,
+              "predicted": 50
+            },
+            "CAP": {
+              "support": 6,
+              "recall": 0.5,
+              "predicted": 15
+            },
+            "VITESSE": {
+              "support": 2,
+              "recall": 0.0,
+              "predicted": 0
+            },
+            "ROUTE": {
+              "support": 3,
+              "recall": 0.3333333333333333,
+              "predicted": 6
+            },
+            "PISTE": {
+              "support": 8,
+              "recall": 0.25,
+              "predicted": 17
+            },
+            "TRANSPONDEUR": {
+              "support": 0,
+              "recall": null,
+              "predicted": 1
+            },
+            "QNH": {
+              "support": 1,
+              "recall": 0.0,
+              "predicted": 1
+            },
+            "FRÉQUENCE": {
+              "support": 3,
+              "recall": 0.0,
+              "predicted": 8
+            }
+          }
+        }
+      },
+      "student_injected": {
+        "status": {
+          "n": 31,
+          "accuracy": 0.6451612903225806,
+          "f1_macro": 0.26143790849673204,
+          "recall_ERREUR": 0.6451612903225806,
+          "recall_INCOMPLET": null,
+          "false_alarms_per_100_correct": null,
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              0,
+              20
+            ]
+          ],
+          "support": {
+            "CORRECT": 0,
+            "INCOMPLET": 0,
+            "ERREUR": 31
+          },
+          "correct_count": 20
+        },
+        "elements": {
+          "f1_micro": 0.8518518518518519,
+          "per_element": {
+            "INDICATIF": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "NIVEAU": {
+              "support": 31,
+              "recall": 0.7419354838709677,
+              "predicted": 23
+            },
+            "CAP": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "VITESSE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "ROUTE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "PISTE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "TRANSPONDEUR": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "QNH": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            },
+            "FRÉQUENCE": {
+              "support": 0,
+              "recall": null,
+              "predicted": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
