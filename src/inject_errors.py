@@ -177,9 +177,39 @@ def run(splits=("train", "val"), seed=SEED, max_per_parent=1):
 
     write_report(enriched, stats, skips, examples, rng)
     return enriched
-
-
 def write_report(enriched, stats, skips, examples, rng):
     lines = ["# Rapport générateur d'erreurs", ""]
     for name, (_fn, element) in INJECTORS.items():
-        counts = ", ".join(f"{s
+        counts = ", ".join(f"{s}={stats[s][name]}" for s in enriched)
+        lines.append(f"- {name} ({element}) : {counts}")
+
+    lines.append("\n## Statuts")
+    for split, rows in enriched.items():
+        c = Counter(r["status"] for r in rows)
+        n = len(rows)
+        detail = ", ".join(f"{s} {c[s]} ({100 * c[s] / n:.0f}%)" for s in ("CORRECT", "INCOMPLET", "ERREUR"))
+        lines.append(f"- {split} ({n}) : {detail}")
+
+    lines.append("\n## Rejets")
+    for name, counter in skips.items():
+        lines.append(f"- {name} : " + ", ".join(f"{why} ({n})" for why, n in counter.most_common()))
+
+    lines.append("\n## Échantillon (20 paires)")
+    for parent, out in rng.sample(examples, min(20, len(examples))):
+        lines.append(
+            f"\n**{out['pair_id']}** ({out['split']})\n"
+            f"- ctl: {parent['clearance_ref']} | {parent['clearance_whisper']}\n"
+            f"- ref: {parent['readback_ref']} -> {out['readback_ref']}\n"
+            f"- wsp: {parent['readback_whisper']} -> {out['readback_whisper']}"
+        )
+
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    (REPORTS / "generator_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    enriched = run(seed=SEED, max_per_parent=1)
+    for split, rows in enriched.items():
+        c = Counter(r["status"] for r in rows)
+        print(f"{split}: {len(rows)} paires | " + " ".join(f"{k}={v}" for k, v in sorted(c.items())))
+    print(f"rapport : {REPORTS / 'generator_report.md'}")
