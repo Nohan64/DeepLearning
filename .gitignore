@@ -23,22 +23,5 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Secrets et configurations locales
-.env
-.env.*
-!.env.example
-.envrc
-
-# Logs et caches
-*.log
-.cache/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Environnements et compilation
-env/
-ENV/
-build/
-dist/
-*.egg-info/
+# Installation Windows
+windows/setup.log

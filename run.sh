@@ -10,6 +10,7 @@
 # Variables : PYTHON, MODEL_DIR, RBO_DIR, TRANSFORMER_ARGS (ex. "--model-name roberta-base --batch-size 8")
 set -euo pipefail
 cd "$(dirname "$0")"
+export PYTHONUTF8=1   # accents dans la console Windows
 
 PY=${PYTHON:-$(command -v python3 || command -v python)}
 TRANSFORMER_ARGS=${TRANSFORMER_ARGS:-}
