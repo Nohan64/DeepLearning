@@ -25,3 +25,7 @@ Thumbs.db
 
 # Installation Windows
 windows/setup.log
+# Essais rapides (QUICK=1) : pas a publier
+outputs/transformer/quick_*/
+# Jeu de l equipe : reconstruit par src/transcribe.py build a partir de labels.csv et transcriptions.jsonl
+data/team/team.jsonl

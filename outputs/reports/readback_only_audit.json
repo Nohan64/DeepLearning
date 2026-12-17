@@ -1,18 +1,18 @@
 {
-  "model": "tfidf",
+  "model": "transformer",
   "split": "val",
   "n_modified_pairs": 31,
   "ref": {
-    "share_modified_more_suspicious": 0.5161290322580645,
-    "mean_suspicion_modified": 0.653522268565127,
-    "mean_suspicion_original": 0.654825743873578,
-    "f1_macro_status_val": 0.48946331639560264
+    "share_modified_more_suspicious": 0.4838709677419355,
+    "mean_suspicion_modified": 0.6730414032936096,
+    "mean_suspicion_original": 0.667409360408783,
+    "f1_macro_status_val": 0.5851984745743438
   },
   "whisper": {
-    "share_modified_more_suspicious": 0.3870967741935484,
-    "mean_suspicion_modified": 0.629961338570506,
-    "mean_suspicion_original": 0.6366860614692563,
-    "f1_macro_status_val": 0.4706560334405047
+    "share_modified_more_suspicious": 0.45161290322580644,
+    "mean_suspicion_modified": 0.7166317701339722,
+    "mean_suspicion_original": 0.7021929621696472,
+    "f1_macro_status_val": 0.5182588850853024
   },
   "reading": "Proche de 50 % : pas d'empreinte nette. Nettement au-dessus : le générateur laisse une trace que le modèle repère sans regarder la clairance ; la trouver et la corriger."
 }

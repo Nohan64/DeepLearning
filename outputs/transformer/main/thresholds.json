@@ -1,0 +1,19 @@
+{
+  "tau_E": 0.02,
+  "tau_I": 0.5,
+  "recall_ERREUR": 0.71875,
+  "false_alarms_per_100_correct": 10.964912280701753,
+  "budget_false_alarms_per_100_correct": 20.0,
+  "tau_elements": {
+    "INDICATIF": 0.5,
+    "NIVEAU": 0.5,
+    "CAP": 0.5,
+    "VITESSE": 0.5,
+    "ROUTE": 0.5,
+    "PISTE": 0.5,
+    "TRANSPONDEUR": 0.5,
+    "QNH": 0.5,
+    "FRÉQUENCE": 0.5
+  },
+  "chosen_on": "validation, transcriptions Whisper"
+}

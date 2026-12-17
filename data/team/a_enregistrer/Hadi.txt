@@ -1,0 +1,147 @@
+Enregistrements de Hadi : 138 fichiers, un par ligne.
+Dire le texte en anglais, voix naturelle, sans les virgules. Varier un peu le débit. Refaire si on bute.
+Format WAV de préférence. Nommer le fichier exactement comme indiqué.
+
+=== Rôle contrôleur (69 fichiers)
+
+team-001_ctl.wav : air france one two three, climb flight level three four zero
+team-004_ctl.wav : lufthansa four alpha bravo, descend flight level one two zero
+team-007_ctl.wav : ryanair seven five six, climb flight level two five zero
+team-010_ctl.wav : easyjet two niner charlie, descend flight level three zero zero
+team-013_ctl.wav : british airways three eight zero, climb flight level one eight zero
+team-016_ctl.wav : csa four alpha bravo, descend flight level two seven zero
+team-019_ctl.wav : klm five one two, climb flight level three six zero
+team-022_ctl.wav : iberia eight four papa, descend flight level one zero zero
+team-025_ctl.wav : ryanair seven five six, turn left heading two one zero
+team-028_ctl.wav : easyjet two niner charlie, turn right heading three two zero
+team-031_ctl.wav : british airways three eight zero, turn left heading zero niner zero
+team-034_ctl.wav : csa four alpha bravo, turn right heading one four zero
+team-037_ctl.wav : klm five one two, turn left heading two seven zero
+team-040_ctl.wav : iberia eight four papa, turn right heading zero five zero
+team-043_ctl.wav : swiss two zero six, turn left heading three zero zero
+team-046_ctl.wav : british airways three eight zero, reduce speed two two zero knots
+team-049_ctl.wav : csa four alpha bravo, reduce speed one eight zero knots
+team-052_ctl.wav : klm five one two, reduce speed two five zero knots
+team-055_ctl.wav : iberia eight four papa, reduce speed two one zero knots
+team-058_ctl.wav : swiss two zero six, reduce speed one niner zero knots
+team-061_ctl.wav : vueling six three tango, reduce speed two four zero knots
+team-064_ctl.wav : lufthansa four alpha bravo, qnh one zero one three
+team-067_ctl.wav : ryanair seven five six, qnh one zero two four
+team-070_ctl.wav : easyjet two niner charlie, qnh one zero zero eight
+team-073_ctl.wav : british airways three eight zero, qnh zero niner niner eight
+team-076_ctl.wav : csa four alpha bravo, qnh one zero one seven
+team-079_ctl.wav : klm five one two, qnh one zero three two
+team-082_ctl.wav : iberia eight four papa, qnh zero niner eight five
+team-085_ctl.wav : easyjet two niner charlie, squawk four one five two
+team-088_ctl.wav : british airways three eight zero, squawk two three zero seven
+team-091_ctl.wav : csa four alpha bravo, squawk six four two one
+team-094_ctl.wav : klm five one two, squawk one seven five four
+team-097_ctl.wav : iberia eight four papa, squawk five two six three
+team-100_ctl.wav : swiss two zero six, squawk three zero four five
+team-103_ctl.wav : csa four alpha bravo, contact radar one two seven decimal one two five
+team-106_ctl.wav : klm five one two, contact radar one one eight decimal seven zero zero
+team-109_ctl.wav : iberia eight four papa, contact radar one three two decimal five five zero
+team-112_ctl.wav : swiss two zero six, contact radar one two four decimal eight zero five
+team-115_ctl.wav : vueling six three tango, contact radar one three four decimal two two five
+team-118_ctl.wav : volotea niner two one, contact radar one two one decimal niner seven five
+team-121_ctl.wav : klm five one two, runway two four left cleared to land
+team-124_ctl.wav : iberia eight four papa, runway zero five right cleared to land
+team-127_ctl.wav : swiss two zero six, runway two three cleared to land
+team-130_ctl.wav : vueling six three tango, runway one one left cleared to land
+team-133_ctl.wav : volotea niner two one, runway three two right cleared to land
+team-136_ctl.wav : transavia one four eight, runway zero niner cleared to land
+team-139_ctl.wav : iberia eight four papa, cleared via voz one hotel
+team-142_ctl.wav : swiss two zero six, cleared via direct to nancy
+team-145_ctl.wav : vueling six three tango, cleared via direct to limoges
+team-148_ctl.wav : volotea niner two one, cleared via alfa five juliett
+team-151_ctl.wav : transavia one four eight, cleared via direct to bordeaux
+team-154_ctl.wav : air france one two three, climb flight level three four zero
+team-157_ctl.wav : easyjet two niner charlie, climb flight level three zero zero
+team-160_ctl.wav : klm five one two, climb flight level three six zero
+team-163_ctl.wav : vueling six three tango, climb flight level one two zero
+team-166_ctl.wav : air france one two three, traffic twelve o clock five miles opposite direction
+team-169_ctl.wav : easyjet two niner charlie, wind two seven zero degrees one two knots
+team-172_ctl.wav : klm five one two, number two for approach
+team-175_ctl.wav : vueling six three tango, standby for further climb
+team-178_ctl.wav : air france one two three, expect direct bordeaux after passing limoges
+team-181_ctl.wav : speedbird one delta alpha reduce speed one six zero knots descend altitude two thousand feet
+team-184_ctl.wav : speedbird seven four seven seven turn left heading one one zero good day
+team-187_ctl.wav : finnair two two four four fly heading two three zero
+team-190_ctl.wav : ryanair three kilo echo qnh one zero one five contact munich radar one three two decimal four one
+team-193_ctl.wav : swiss one charlie kilo turn right heading zero eight zero maintain speed two two zero knots
+team-196_ctl.wav : ryanair nine six nine eight contact praha approach one three one decimal two seven five maintain speed two zero zero knots
+team-199_ctl.wav : wizz air eight eight two five squawk three three six three
+team-202_ctl.wav : finnair one november delta reduce speed two two zero knots climb flight level three eight zero good day
+team-205_ctl.wav : lufthansa nine golf foxtrot qnh one zero two three
+
+=== Rôle pilote (69 fichiers)
+
+team-003_plt.wav : climb flight level four three zero, air france one two three
+team-006_plt.wav : descend flight level one three zero, lufthansa four alpha bravo
+team-009_plt.wav : climb flight level five two zero, ryanair seven five six
+team-012_plt.wav : descend flight level three one zero, easyjet two niner charlie
+team-015_plt.wav : climb flight level eight one zero, british airways three eight zero
+team-018_plt.wav : descend flight level three seven zero, csa four alpha bravo
+team-021_plt.wav : climb flight level three four zero, klm five one two
+team-024_plt.wav : descend flight level two zero zero, iberia eight four papa
+team-027_plt.wav : turn left heading one two zero, ryanair seven five six
+team-030_plt.wav : turn left heading three two zero, easyjet two niner charlie
+team-033_plt.wav : turn left heading zero eight zero, british airways three eight zero
+team-036_plt.wav : turn left heading one four zero, csa four alpha bravo
+team-039_plt.wav : turn left heading two six zero, klm five one two
+team-042_plt.wav : turn left heading zero five zero, iberia eight four papa
+team-045_plt.wav : turn left heading three one zero, swiss two zero six
+team-048_plt.wav : reduce speed two zero two knots, british airways three eight zero
+team-051_plt.wav : reduce speed two eight zero knots, csa four alpha bravo
+team-054_plt.wav : reduce speed two one zero knots, klm five one two
+team-057_plt.wav : reduce speed two two zero knots, iberia eight four papa
+team-060_plt.wav : reduce speed one eight zero knots, swiss two zero six
+team-063_plt.wav : reduce speed two six zero knots, vueling six three tango
+team-066_plt.wav : qnh one zero three one, lufthansa four alpha bravo
+team-069_plt.wav : qnh one zero two zero, ryanair seven five six
+team-072_plt.wav : qnh one zero zero five, easyjet two niner charlie
+team-075_plt.wav : qnh zero niner niner six, british airways three eight zero
+team-078_plt.wav : qnh one zero one six, csa four alpha bravo
+team-081_plt.wav : qnh one zero three one, klm five one two
+team-084_plt.wav : qnh zero niner five eight, iberia eight four papa
+team-087_plt.wav : squawk four five one two, easyjet two niner charlie
+team-090_plt.wav : squawk two three zero six, british airways three eight zero
+team-093_plt.wav : squawk six two four one, csa four alpha bravo
+team-096_plt.wav : squawk one seven five two, klm five one two
+team-099_plt.wav : squawk five six two three, iberia eight four papa
+team-102_plt.wav : squawk three zero four seven, swiss two zero six
+team-105_plt.wav : one two seven decimal two one five, csa four alpha bravo
+team-108_plt.wav : one one eight decimal six zero zero, klm five one two
+team-111_plt.wav : one three two decimal five zero zero, iberia eight four papa
+team-114_plt.wav : one two four decimal seven zero five, swiss two zero six
+team-117_plt.wav : one three four decimal two five zero, vueling six three tango
+team-120_plt.wav : one two one decimal niner two five, volotea niner two one
+team-123_plt.wav : hold short runway two four right, klm five one two
+team-126_plt.wav : hold short runway zero six right, iberia eight four papa
+team-129_plt.wav : hold short runway three two, swiss two zero six
+team-132_plt.wav : hold short runway one two left, vueling six three tango
+team-135_plt.wav : hold short runway three two left, volotea niner two one
+team-138_plt.wav : hold short runway zero eight, transavia one four eight
+team-141_plt.wav : cleared voz one alpha, iberia eight four papa
+team-144_plt.wav : cleared direct to nantes, swiss two zero six
+team-147_plt.wav : cleared direct to lyon, vueling six three tango
+team-150_plt.wav : cleared alfa five lima, volotea niner two one
+team-153_plt.wav : cleared direct to biarritz, transavia one four eight
+team-156_plt.wav : climb flight level two five zero, ryanair seven six five
+team-159_plt.wav : climb flight level two seven zero, csa four bravo alpha
+team-162_plt.wav : climb flight level three four zero, swiss two six zero
+team-165_plt.wav : climb flight level three zero zero, transavia one eight four
+team-168_plt.wav : roger, ryanair seven five six
+team-171_plt.wav : wilco, csa four alpha bravo
+team-174_plt.wav : roger, swiss two zero six
+team-177_plt.wav : wilco, transavia one four eight
+team-180_plt.wav : roger, ryanair seven five six
+team-183_plt.wav : squawking zero seven one one descend flight level two one zero austrian nine two five zero
+team-186_plt.wav : right heading zero six zero qnh nine nine four smartwings two kilo alpha
+team-189_plt.wav : runway zero four line up and wait austrian nine five five nine
+team-192_plt.wav : descend flight level three three zero four xray yankee
+team-195_plt.wav : left heading two one zero
+team-198_plt.wav : turn left heading zero three zero one two five decimal eight easy one charlie kilo
+team-201_plt.wav : squawk four two one four speedbird nine echo lima
+team-204_plt.wav : say again please four kilo delta
+team-207_plt.wav : one zero zero five correction one zero zero four descending four thousand feet four tango zulu

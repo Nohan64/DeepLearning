@@ -1,7 +1,8 @@
 """Enregistrements de l'équipe (section 5.3) : transcription Whisper puis construction de data/team/team.jsonl.
 
 Organisation :
-    data/team/audio/p001_clairance.wav, data/team/audio/p001_collationnement.wav, …   (un fichier = un tour)
+    data/team/audio/team-001_ctl.wav (contrôleur), data/team/audio/team-001_plt.wav (pilote), …  (un fichier = un tour)
+                           (les noms p001_clairance.wav / p001_collationnement.wav marchent aussi)
     data/team/labels.csv   colonnes pair_id,status,elements,clearance_ref,readback_ref
                            (le texte écrit puis dit, et son label ; éléments séparés par « | »)
 
@@ -25,7 +26,8 @@ from common import ELEMENTS, STATUSES, TEAM_DIR, read_jsonl, write_jsonl
 AUDIO_DIR = TEAM_DIR / "audio"
 LABELS = TEAM_DIR / "labels.csv"
 TRANSCRIPTIONS = TEAM_DIR / "transcriptions.jsonl"
-NAME = re.compile(r"(?P<pair>[^/\\]+?)_(?P<turn>clairance|collationnement)\.\w+$")
+NAME = re.compile(r"(?P<pair>[^/\\]+?)_(?P<turn>clairance|collationnement|ctl|plt)\.\w+$", re.IGNORECASE)
+TURN = {"ctl": "clairance", "plt": "collationnement", "clairance": "clairance", "collationnement": "collationnement"}
 
 
 def _plain(s: str) -> str:
@@ -33,6 +35,11 @@ def _plain(s: str) -> str:
 
 
 ELEMENT_BY_PLAIN = {_plain(e): e for e in ELEMENTS}
+
+
+def plain_text(s: str) -> str:
+    """Comme les transcriptions de référence du jeu de base : minuscules, sans ponctuation."""
+    return " ".join(re.sub(r"[^\w\s]", " ", s.lower()).split())
 
 
 def cmd_whisper(args) -> None:
@@ -57,7 +64,7 @@ def cmd_build(args) -> None:
     for r in read_jsonl(TRANSCRIPTIONS) if TRANSCRIPTIONS.exists() else []:
         m = NAME.search(r["file"])
         if m:
-            whisper[(m["pair"], m["turn"])] = r["whisper"]
+            whisper[(m["pair"], TURN[m["turn"].lower()])] = r["whisper"]
     rows, problems = [], []
     with open(LABELS, encoding="utf-8-sig", newline="") as f:
         for line in csv.DictReader(f):
@@ -72,10 +79,11 @@ def cmd_build(args) -> None:
             missing = [t for t in ("clairance", "collationnement") if (pid, t) not in whisper]
             if missing:
                 problems.append(f"{pid} : pas de transcription Whisper pour {', '.join(missing)}")
+            tid = pid if pid.startswith("team-") else f"team-{pid}"
             rows.append({
-                "pair_id": f"team-{pid}", "recording_id": f"team-{pid}", "split": "team", "source": "team",
-                "clearance_ref": line["clearance_ref"].strip().lower(),
-                "readback_ref": line["readback_ref"].strip().lower(),
+                "pair_id": tid, "recording_id": tid, "split": "team", "source": "team",
+                "clearance_ref": plain_text(line["clearance_ref"]),
+                "readback_ref": plain_text(line["readback_ref"]),
                 "clearance_whisper": whisper.get((pid, "clairance"), ""),
                 "readback_whisper": whisper.get((pid, "collationnement"), ""),
                 "status": status, "elements": elements,

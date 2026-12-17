@@ -3,7 +3,7 @@
     "wer_corpus": 0.7573755681657773,
     "wer_median_per_turn": 0.46153846153846156,
     "turns": 2864,
-    "element_error_rate": 0.297795771479982,
+    "element_error_rate": 0.29752808988764046,
     "element_error_rate_by_element": {
       "PISTE": 0.2798913043478261,
       "FRÉQUENCE": 0.33418367346938777,
@@ -12,7 +12,7 @@
       "NIVEAU": 0.16970387243735763,
       "ROUTE": 0.714765100671141,
       "TRANSPONDEUR": 0.03571428571428571,
-      "QNH": 0.3018867924528302
+      "QNH": 0.2909090909090909
     },
     "element_values": {
       "PISTE": 368,
@@ -22,7 +22,7 @@
       "NIVEAU": 878,
       "ROUTE": 298,
       "TRANSPONDEUR": 28,
-      "QNH": 53
+      "QNH": 55
     },
     "correct_pairs_with_value_lost_by_whisper": 306
   },

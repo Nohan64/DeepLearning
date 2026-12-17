@@ -35,13 +35,13 @@ _RE = {
     "FL": re.compile(rf"\b(?:flight level|level) {_n(2, 3)}"),
     "ALT_FEET": re.compile(rf"{_n(3, 5)} (?:feet|ft)\b"),
     "ALT_WORD": re.compile(rf"\baltitude {_n(3, 5)}(?! {D})"),
-    "HDG": re.compile(rf"\b(?:(left|right) (?:turn )?)?(?:turn (left|right) )?heading {_n(3, 3)}"),
+    "HDG": re.compile(rf"\b(?:(left|right) (?:turn )?)?(?:turn (left|right) )?heading {_n(3, 3)}(?: (?:turning )?(left|right)\b)?"),
     "TURN": re.compile(rf"\b(?:turn )?(left|right) {_n(3, 3)}(?! {D})"),
     "SPD": re.compile(rf"\bspeed {_n(2, 3)}(?! {D})"),
     "SPD_KT": re.compile(rf"{_n(2, 3)} knots\b"),
     "SPD_VERB": re.compile(rf"\b(?:reduce|increase)(?: speed)?(?: to)? {_n(2, 3)}(?! {D})"),
     "SQK": re.compile(rf"\bsquawk(?:ing)? {_n(4, 4)}"),
-    "QNH": re.compile(rf"\b(?:qnh|q n h) {_n(4, 4)}"),
+    "QNH": re.compile(rf"\b(?:qnh|q n h) {_n(3, 4)}(?! {D})"),        # 998 se dit "qnh nine nine eight"
     "FREQ_DEC": re.compile(rf"{_n(3, 3)} decimal {_n(1, 3)}"),
     "FREQ_CONTACT": re.compile(rf"\b(?:contact|monitor|call)(?: [a-z]+){{0,3}}? {_n(5, 6)}(?! {D})"),
     "RWY": re.compile(rf"\brunway {_n(1, 2)}(?: (left|right|center|centre))?"),
@@ -111,7 +111,7 @@ def extract(text_norm: str) -> dict[str, list[tuple]]:
             if 500 <= v <= 20000 and v % 100 == 0:
                 add("NIVEAU", ("ALT", v))
     for m in _RE["HDG"].finditer(t):
-        add("CAP", (m.group(1) or m.group(2), to_digits(m.group(3))))
+        add("CAP", (m.group(1) or m.group(2) or m.group(4), to_digits(m.group(3))))
     for m in _RE["TURN"].finditer(t):
         hdg = to_digits(m.group(2))
         if not any(v[1] == hdg for v in vals["CAP"]):
